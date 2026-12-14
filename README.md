@@ -1,27 +1,30 @@
 # HR Employee Attrition Analysis
 
-An interactive HR analytics dashboard developed using Tableau to explore employee attrition patterns, identify workforce trends, and generate insights that can support data-driven HR decisions.
+An interactive HR analytics dashboard developed using Tableau Public to analyse employee attrition patterns, explore workforce trends, and generate insights that support data-driven HR decisions.
 
 ## Project Overview
 
-Employee attrition is an important challenge for organizations. Understanding why employees leave and identifying workforce patterns can help HR teams improve employee retention and workforce planning.
+Employee attrition is an important challenge for organizations. Understanding workforce patterns and identifying factors associated with employee turnover can help HR teams improve employee retention and workforce planning.
 
-This project analyses employee attrition across different demographic and professional categories through an interactive Tableau dashboard.
+This project uses data visualization and exploratory analysis to examine employee attrition across different demographic and professional categories.
 
-## Objectives
+## Project Objectives
 
 - Analyse overall employee attrition and retention.
 - Identify departments with higher attrition rates.
 - Explore attrition patterns across age groups and gender.
-- Understand the relationship between overtime and employee attrition.
-- Examine attrition across job roles and marital status.
-- Explore monthly income distribution based on attrition.
+- Examine the relationship between overtime and employee attrition.
+- Analyse attrition across job roles and marital status.
+- Understand monthly income distribution based on attrition.
+- Explore the relationship between business travel and employee attrition.
 
 ## Dashboard Preview
 
-![HR Employee Attrition Dashboard](Images/dashboard_preview.png)
+![HR Employee Attrition Dashboard](dashboard.png)
 
 ## Key Performance Indicators
+
+The dashboard highlights the following KPIs:
 
 - Total Employees
 - Active Employees
@@ -29,26 +32,9 @@ This project analyses employee attrition across different demographic and profes
 - Attrition Rate
 - Average Monthly Income
 
-## Dashboard Insights
+## Dashboard Visualizations
 
-The analysis explores the following patterns:
-
-- Sales department shows a comparatively higher attrition rate.
-- Younger employees show notable attrition patterns.
-- Attrition varies across gender and marital status.
-- Employees working overtime show higher attrition.
-- Monthly income distributions differ between employees who leave and those who stay.
-- Business travel frequency provides another dimension for examining attrition.
-
-## Tools & Technologies
-
-- Tableau Public – Dashboard development and data visualization.
-- Microsoft Excel – Dataset inspection and preparation.
-- Data Analytics – Exploratory analysis and interpretation.
-
-## Visualizations
-
-The dashboard includes:
+The interactive dashboard includes:
 
 1. HR KPI Overview
 2. Attrition by Department
@@ -60,28 +46,36 @@ The dashboard includes:
 8. Monthly Income Distribution by Attrition
 9. Attrition by Business Travel
 
+## Key Insights
+
+The dashboard explores several workforce patterns:
+
+- The Sales department shows a comparatively higher attrition rate.
+- Attrition patterns vary across different age groups.
+- Differences in attrition can be explored across gender and marital status.
+- Overtime status provides another perspective on employee turnover.
+- Monthly income distributions can be compared between employees who leave and those who stay.
+- Business travel frequency offers additional insight into workforce attrition patterns.
+
+## Tools & Technologies
+
+- **Tableau Public:** Interactive dashboard development and data visualization.
+- **Microsoft Excel:** Dataset inspection and preparation.
+- **Data Analytics:** Exploratory analysis and interpretation.
+
 ## Repository Structure
 
 ```text
 HR-Employee-Attrition-Analysis/
 │
-├── Dashboard/
-│   └── HR_Employee_Attrition_Dashboard.twbx
-│
-├── Images/
-│   └── dashboard_preview.png
-│
-├── Dataset/
-│   └── HR_Employee_Attrition.csv
-│
+├── HR Dashboard.twbx
+├── dashboard.png
 └── README.md
 ```
 
-*Note: The dataset folder is optional if the dataset cannot be redistributed.*
-
 ## Conclusion
 
-This project demonstrates how data visualization and exploratory analysis can help uncover employee attrition patterns and provide useful insights for HR analytics and workforce management.
+This project demonstrates how data analytics and interactive visualizations can be used to explore employee attrition, identify workforce patterns, and generate meaningful insights for HR analytics and workforce management.
 
 ---
 
